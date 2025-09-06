@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Projet</title>
+</head>
+<body>
+     <!-- SECTION ACCUEIL -->
+   <header>
+    <div class="logo"> 
+        <span class="nom">Traoré</span> <span class="prenom">Aichatou</span> 
+    </div>
+        <nav>
+            <ul class="nav-link">
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#">À propos</a></li>
+            <li><a href="#">Projets</a></li>
+            <li><a href="#">Competences</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        </nav>
+   </header>
+    <!-- SECTION DESCRIPTION -->
+    <section id="noix">
+        <div class="container">
+            <div class="text">
+                <h1>Je suis <span class="prenom">Aichatou</span>,
+                     Développeuse en devenir Passionné par le web et le design!</h1>
+                     <a href="#projects" class="ous">Voir mes projets</a>
+            </div>
+            <div class="imgs">
+                <img src="photo.jpg" alt="illustration développeur " width="400" height="400">
+            </div>
+        </div>
+    </section>
+     <!-- SECTION A PROPOS -->
+    <section id="about">
+        <h2>À propos</h2>
+        <div class="about-container">
+            <div class="about-text">
+                <p>Je m'appelle <span class="prenom">Aichatou Traoré</span>, 
+                    Passionné par la création de sites web modernes et interactifs.</p>
+                <p>Je suis actuellement étudiante en <span class="prenom"> développement web</span>, 
+                    et je cherche à améliorer mes compétences en <span class="prenom">JavaScript, HTML et CSS</span>.</p>
+                <p>J'adore transformer mes idées en projets concrets et expérimenter avec les nouvelles technologies. </p>
+                <a href="mon CV.pdf" class="btn" download>Télécharger mon CV</a>
+            </div>
+            <div class="about-img">
+                <img id="ma-photo" src="Snapchat-518411578.jpg" alt="photo de profil">
+            </div>
+        </div>
+
+    </section>
+    <!-- SECTION MES PROJETS -->
+<section id="projects">
+    <h2>Mes Projets</h2>
+    <div class="projects-container">
+
+        <!-- Projet 1 -->
+        <div class="project-card">
+            <p>Un mini-jeu interactif en JavaScript qui utilise des événements DOM.</p>
+            <p class="tags">#html #css #js</p>
+            <a href="#projects" class="btn">Voir</a>
+        </div>
+
+        <!-- Projet 2 -->
+        <div class="project-card">
+            <p>Un mini-jeu interactif en JavaScript qui utilise des événements DOM.</p>
+            <p class="tags">#html #css #js</p>
+            <a href="#projects" class="btn">Voir</a>
+        </div>
+
+        <!-- Projet 3 -->
+        <div class="project-card">
+            <p>Un mini-jeu interactif en JavaScript qui utilise des événements DOM.</p>
+            <p class="tags">#html #css #js</p>
+            <a href="#projects" class="btn">Voir</a>
+        </div>
+
+    </div>
+</section>
+
+   <!-- SECTION COMPÉTENCES -->
+<section id="skills">
+    <h2>Mes Compétences</h2>
+    <div class="skills-container">
+
+        <!-- Soft Skills -->
+        <div class="skills-box">
+            <h3>Soft Skills</h3>
+            
+            <div class="skill">
+                <p>Gestion de projet</p>
+                <div class="progression-bar">
+                    <div class="progression" style="width: 70%;"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>Résolution de problème</p>
+                <div class="progression-bar">
+                    <div class="progression" style="width: 80%;"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>Adaptabilité</p>
+                <div class="progression-bar">
+                    <div class="progression" style="width: 90%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hard Skills -->
+        <div class="skills-box">
+            <h3>Hard Skills</h3>
+            
+            <div class="skill">
+                <p>HTML</p>
+                <div class="progression-bar">
+                    <div class="progression" style="width: 95%;"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>CSS</p>
+                <div class="progression-bar">
+                    <div class="progression" style="width: 95%;"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>JavaScript</p>
+                <div class="progression-bar">
+                     <div class="progression" style="width: 25%;"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>VS Code</p>
+                <div class="progression-bar">
+                    <div class="progression" style="width: 95%;"></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+    <!-- SECTION CONTACT -->
+<section id="contact">
+    <h2>Vous avez un projet en tête ?</h2>
+    <p>N'hésitez pas à me <span class="highlight">contacter</span></p>
+
+    <form class="contact-form">
+        <div class="form-group">
+            <input type="text" name="prenom" placeholder="Votre prénom" required>
+            <input type="text" name="nom" placeholder="Votre nom" required>
+        </div>
+
+        <input type="text" name="sujet" placeholder="Votre sujet" required>
+
+        <textarea name="message" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
+
+        <button type="submit" class="btn">Envoyer</button>
+    </form>
+</section>
+    <!-- FOOTER -->
+<footer>
+    <p>Designed by <span class="highlight">Aïchatou Traoré</span> | Tous droits réservés © 2025</p>
+</footer>
+
+
+   <script src="script.js"></script> 
+</body>
+</html>
